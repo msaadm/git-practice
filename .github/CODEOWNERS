@@ -1,0 +1,7 @@
+# Default owner for everything
+*                     @msaadm
+
+# Deploy power: infrastructure, pipelines, cluster config
+/infra/               @msaadm
+/.github/workflows/   @msaadm
+/k8s/                 @msaadm
