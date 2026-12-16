@@ -16,4 +16,6 @@ Ruleset banaya hai default branch ke liye jisme yeh rules hain:
 - Allowed merge methods: Squash Only
 
 ## Consequences
-Ab kisi bhi change ke liye PR banani hogi, or woh squash hokar Main branch me merge hojayegi.
+- Faida: main ki history saaf rahegi. Har PR ek commit ban jayega, aur us ka title changelog ki tarah parha jayega.
+- Qeemat: chhoti si typo fix ke liye bhi branch aur PR banana parega. Bypass list khali hai, is liye emergency mein bhi main khud seedha push nahi kar sakta.
+- Qeemat: squash ke baad branch ke andar ke chhote commits main mein nahi dikhte. Is liye PR ka title soch samajh kar likhna parega.
